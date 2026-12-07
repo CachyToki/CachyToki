@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/toki_alpha.png" align="left" width="45"> <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/speaki_alpha.png" align="left" width="60"> CachyToki/TokiCachy
+# <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/toki_alpha.png" align="left" width="45"> <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/speaki_alpha.png" align="left" width="60"> CachyToki
 
 ## About
 
@@ -18,4 +18,4 @@ These repos are all my Hobby.
 [Popmix](https://popmix-os.net/)
 
 # Website
-[cachytoki.xyz](https://cachytoki.xyz/)
+[cachytoki.xyz](https://cachytoki.com/)
