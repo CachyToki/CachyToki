@@ -15,7 +15,6 @@ These repos are all my Hobby.
 
 # Organizations
 [monochrome Project.](https://github.com/mncrp)
-[Popmix](https://popmix-os.net/)
 
 # Website
 [cachytoki.xyz](https://cachytoki.com/)
