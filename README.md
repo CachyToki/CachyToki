@@ -24,7 +24,9 @@ These repos i made are all my Hobby. (except Forks)
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=dmu8f8ktpavweuu3a4tc39qap&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=dmu8f8ktpavweuu3a4tc39qap&redirect=true)
 
 # Organizations
-[monochrome Project.](https://github.com/mncrp)
+[monochrome Project.(Inactive)](https://github.com/mncrp)
+
+Currently moving to Independent Dev.
 
 # Website
-[cachytoki.xyz](https://cachytoki.com/)
+[cachytoki.com](https://cachytoki.com/)
