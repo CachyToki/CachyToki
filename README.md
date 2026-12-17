@@ -14,7 +14,7 @@ Hi, I'm TokiCachy.
 
 These repos i made are all my Hobby. (except Forks)
 
-# Langs/Markups Stats
+# Langs/Markups
 [![My Skills](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
 ## Learning
