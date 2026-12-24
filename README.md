@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/toki_alpha.png" align="left" width="39"> <img src="https://raw.githubusercontent.com/CachyToki/my-dotfiles/main/.config/fastfetch/imgs/femme.png" align="left" width="58"> CachyToki
+# <img src="https://raw.githubusercontent.com/CachyToki/CachyToki/main/toki_alpha.png" align="left" width="39"> <img src="https://raw.githubusercontent.com/CachyToki/my-dotfiles/main/config/fastfetch/imgs/femme.png" align="left" width="58"> CachyToki
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
